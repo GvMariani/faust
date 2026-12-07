@@ -10,14 +10,14 @@
 
 Summary:	Faust AUdio Stream (real-time audio signal processing language)
 Name:		faust
-Version:	2.88.0
+Version:	2.95.5
 Release:	1
 License:	LGPL-2.1-or-later and BSD-1-Clause
 Group:		Development/Other
 Url:		https://faust.grame.fr/
 Source0:	https://github.com/grame-cncm/faust/releases/download/%{version}/%{name}-%{version}.tar.gz
 Source100:	faust.rpmlintrc
-Patch0:	faust-2.88.0-fix-env-shebangs.patch
+Patch0:	faust-2.95.5-fix-env-shebangs.patch
 Patch1:	faust-2.85.5-fix-faustmachine-soname.patch
 # Fixed upstream
 #Patch2:	faust-2.85.9-llvm-23.patch
@@ -48,7 +48,7 @@ BuildRequires:	pkgconfig(libxml-2.0)
 BuildRequires:	pkgconfig(libzstd)
 BuildRequires:	pkgconfig(z3)
 Requires:	%{libname} = %{EVRD}
-Requires:	glitz
+Requires:		glitz
 Suggests:	csound
 Suggests:	jackit
 Suggests:	octave

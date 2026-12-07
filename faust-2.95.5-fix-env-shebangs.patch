@@ -1,0 +1,859 @@
+diff -rupN faust-2.95.5.old/architecture/android/gradlew faust-2.95.5/architecture/android/gradlew
+--- faust-2.95.5.old/architecture/android/gradlew	2026-11-28 22:01:15.000000000 +0100
++++ faust-2.95.5/architecture/android/gradlew	2026-12-07 16:50:27.287007496 +0100
+@@ -1,4 +1,4 @@
+-#!/usr/bin/env bash
++#!/usr/bin/bash
+ 
+ ##############################################################################
+ ##
+diff -rupN faust-2.95.5.old/architecture/clap/faust-hot-reload.py faust-2.95.5/architecture/clap/faust-hot-reload.py
+--- faust-2.95.5.old/architecture/clap/faust-hot-reload.py	2026-11-28 22:01:15.000000000 +0100
++++ faust-2.95.5/architecture/clap/faust-hot-reload.py	2026-12-07 16:50:03.742451237 +0100
+@@ -1,4 +1,4 @@
+-#!/usr/bin/env python3
++#!/usr/bin/python3
+ #created by Facundo Franchino
+ """
+ Faust Hot Reload GUI
+@@ -292,4 +292,4 @@ class FaustHotReloadGUI:
+ 
+ if __name__ == "__main__":
+     app = FaustHotReloadGUI()
+-    app.run()
+\ Manca newline alla fine del file
++    app.run()
+diff -rupN faust-2.95.5.old/architecture/daisy/daisy_soundfile_gen.py faust-2.95.5/architecture/daisy/daisy_soundfile_gen.py
+--- faust-2.95.5.old/architecture/daisy/daisy_soundfile_gen.py	2026-11-28 22:01:15.000000000 +0100
++++ faust-2.95.5/architecture/daisy/daisy_soundfile_gen.py	2026-12-07 16:50:55.391401131 +0100
+@@ -1,4 +1,4 @@
+-#!/usr/bin/env python3
++#!/usr/bin/python3
+ # ---------------------------------------------------------------------
+ # faust2daisy : compile-time Soundfile support
+ #
+diff -rupN faust-2.95.5.old/architecture/daisy/sd_upload.py faust-2.95.5/architecture/daisy/sd_upload.py
+--- faust-2.95.5.old/architecture/daisy/sd_upload.py	2026-11-28 22:01:15.000000000 +0100
++++ faust-2.95.5/architecture/daisy/sd_upload.py	2026-12-07 16:51:54.200545833 +0100
+@@ -1,4 +1,4 @@
+-#!/usr/bin/env python3
++#!/usr/bin/python3
+ # ---------------------------------------------------------------------
+ # faust2daisy : host-side soundfile uploader
+ #
+diff -rupN faust-2.95.5.old/architecture/max-msp/faustgen2max.py faust-2.95.5/architecture/max-msp/faustgen2max.py
+--- faust-2.95.5.old/architecture/max-msp/faustgen2max.py	2026-11-28 22:01:15.000000000 +0100
++++ faust-2.95.5/architecture/max-msp/faustgen2max.py	2026-12-07 16:52:34.129872886 +0100
+@@ -1,4 +1,4 @@
+-#!/usr/bin/env python3
++#!/usr/bin/python3
+ """Convert ``faustgen~`` prototype patches to compiled Max externals.
+ 
+ The converter reads one or more ``.maxpat`` files with :mod:`py2max`, walks the
+diff -rupN faust-2.95.5.old/architecture/max-msp/max2faustgen.py faust-2.95.5/architecture/max-msp/max2faustgen.py
+--- faust-2.95.5.old/architecture/max-msp/max2faustgen.py	2026-11-28 22:01:15.000000000 +0100
++++ faust-2.95.5/architecture/max-msp/max2faustgen.py	2026-12-07 16:52:25.993745005 +0100
+@@ -1,4 +1,4 @@
+-#!/usr/bin/env python3
++#!/usr/bin/python3
+ """Replace compiled Faust externals in Max patches by ``faustgen~`` boxes.
+ 
+ This is the reverse of :mod:`faustgen2max`.  A patch that uses externals built
+diff -rupN faust-2.95.5.old/architecture/smartKeyboard/android/gradlew faust-2.95.5/architecture/smartKeyboard/android/gradlew
+--- faust-2.95.5.old/architecture/smartKeyboard/android/gradlew	2026-11-28 22:01:15.000000000 +0100
++++ faust-2.95.5/architecture/smartKeyboard/android/gradlew	2026-12-07 16:51:22.576098320 +0100
+@@ -1,4 +1,4 @@
+-#!/usr/bin/env bash
++#!/usr/bin/bash
+ 
+ ##############################################################################
+ ##
+diff -rupN faust-2.95.5.old/architecture/wwise/orchestrator.py faust-2.95.5/architecture/wwise/orchestrator.py
+--- faust-2.95.5.old/architecture/wwise/orchestrator.py	2026-11-28 22:01:15.000000000 +0100
++++ faust-2.95.5/architecture/wwise/orchestrator.py	2026-12-07 17:22:03.312634415 +0100
+@@ -1,4 +1,4 @@
+-#!/usr/bin/env python3
++#!/usr/bin/python3
+ """
+ The Faust2Wwise conversion process is applied with the following steps:
+     Preliminary/Preparation Step: Setup and Validation
+@@ -330,4 +330,4 @@ class Faust2WwiseOrchestrator:
+         self.build_plugin()             # step 5
+         self.cleanup()                  # outro
+         
+-        self.cfg.print_summary()        # print summary info
+\ Manca newline alla fine del file
++        self.cfg.print_summary()        # print summary info
+diff -rupN faust-2.95.5.old/libraries/doc/scripts/inject_plots.py faust-2.95.5/libraries/doc/scripts/inject_plots.py
+--- faust-2.95.5.old/libraries/doc/scripts/inject_plots.py	2026-11-28 18:48:50.000000000 +0100
++++ faust-2.95.5/libraries/doc/scripts/inject_plots.py	2026-12-07 16:57:39.399397277 +0100
+@@ -1,4 +1,4 @@
+-#!/usr/bin/env python3
++#!/usr/bin/python3
+ """Insert generated plots into one generated library page.
+ 
+ Injection is by convention rather than by annotation: a heading for
+diff -rupN faust-2.95.5.old/libraries/scripts/audit2.py faust-2.95.5/libraries/scripts/audit2.py
+--- faust-2.95.5.old/libraries/scripts/audit2.py	2026-11-28 18:48:50.000000000 +0100
++++ faust-2.95.5/libraries/scripts/audit2.py	2026-12-07 16:57:09.462937804 +0100
+@@ -1,4 +1,4 @@
+-#!/usr/bin/env python3
++#!/usr/bin/python3
+ """Documentation coverage audit — authoritative version.
+ 
+ For each git-tracked .lib at the repository root, compares top-level
+diff -rupN faust-2.95.5.old/libraries/scripts/audit.py faust-2.95.5/libraries/scripts/audit.py
+--- faust-2.95.5.old/libraries/scripts/audit.py	2026-11-28 18:48:50.000000000 +0100
++++ faust-2.95.5/libraries/scripts/audit.py	2026-12-07 16:57:15.028952138 +0100
+@@ -1,4 +1,4 @@
+-#!/usr/bin/env python3
++#!/usr/bin/python3
+ """Documentation coverage audit — naive first pass.
+ 
+ Matches one doc marker per line against top-level definitions. It does NOT
+diff -rupN faust-2.95.5.old/libraries/scripts/build_faust_doc_index.py faust-2.95.5/libraries/scripts/build_faust_doc_index.py
+--- faust-2.95.5.old/libraries/scripts/build_faust_doc_index.py	2026-11-28 18:48:50.000000000 +0100
++++ faust-2.95.5/libraries/scripts/build_faust_doc_index.py	2026-12-07 16:56:59.817000688 +0100
+@@ -1,4 +1,4 @@
+-#!/usr/bin/env python3
++#!/usr/bin/python3
+ """Build a JSON documentation index from a local Faust libraries checkout.
+ 
+ This script extracts documentation directly from Faust `.lib` source files rather
+diff -rupN faust-2.95.5.old/libraries/scripts/build_standard_functions.py faust-2.95.5/libraries/scripts/build_standard_functions.py
+--- faust-2.95.5.old/libraries/scripts/build_standard_functions.py	2026-11-28 18:48:50.000000000 +0100
++++ faust-2.95.5/libraries/scripts/build_standard_functions.py	2026-12-07 16:56:54.985019130 +0100
+@@ -1,4 +1,4 @@
+-#!/usr/bin/env python3
++#!/usr/bin/python3
+ """Generate doc/docs/standardFunctions.md from the source markers.
+ 
+ The set of functions comes from the `` `name` is a standard Faust function ``
+diff -rupN faust-2.95.5.old/libraries/scripts/check_backends.py faust-2.95.5/libraries/scripts/check_backends.py
+--- faust-2.95.5.old/libraries/scripts/check_backends.py	2026-11-28 18:48:50.000000000 +0100
++++ faust-2.95.5/libraries/scripts/check_backends.py	2026-12-07 16:56:48.913223945 +0100
+@@ -1,4 +1,4 @@
+-#!/usr/bin/env python3
++#!/usr/bin/python3
+ """Compile every regression test for the restricted Faust backends.
+ 
+ Every other check compiles C++ only, yet the libraries are used through
+diff -rupN faust-2.95.5.old/libraries/scripts/check_certify.py faust-2.95.5/libraries/scripts/check_certify.py
+--- faust-2.95.5.old/libraries/scripts/check_certify.py	2026-11-28 18:48:50.000000000 +0100
++++ faust-2.95.5/libraries/scripts/check_certify.py	2026-12-07 16:56:43.604993860 +0100
+@@ -1,4 +1,4 @@
+-#!/usr/bin/env python3
++#!/usr/bin/python3
+ """Regenerate the Lean certification and compare its verdicts with the committed one.
+ 
+ `make certify` diffs the whole of tests/lean/certified.lean, terms included, so
+diff -rupN faust-2.95.5.old/libraries/scripts/check_cpu.py faust-2.95.5/libraries/scripts/check_cpu.py
+--- faust-2.95.5.old/libraries/scripts/check_cpu.py	2026-11-28 18:48:50.000000000 +0100
++++ faust-2.95.5/libraries/scripts/check_cpu.py	2026-12-07 16:56:37.895027787 +0100
+@@ -1,4 +1,4 @@
+-#!/usr/bin/env python3
++#!/usr/bin/python3
+ """Measure the CPU cost of the regression tests, and compare two versions of the libraries.
+ 
+ `make check` and `make check-precision` say whether a change alters what a
+diff -rupN faust-2.95.5.old/libraries/scripts/check_doc.py faust-2.95.5/libraries/scripts/check_doc.py
+--- faust-2.95.5.old/libraries/scripts/check_doc.py	2026-11-28 18:48:50.000000000 +0100
++++ faust-2.95.5/libraries/scripts/check_doc.py	2026-12-07 16:56:32.438407844 +0100
+@@ -1,4 +1,4 @@
+-#!/usr/bin/env python3
++#!/usr/bin/python3
+ """Documentation quality gate.
+ 
+ Aggregates the repository's documentation checks and fails on any
+diff -rupN faust-2.95.5.old/libraries/scripts/check_extremes.py faust-2.95.5/libraries/scripts/check_extremes.py
+--- faust-2.95.5.old/libraries/scripts/check_extremes.py	2026-11-28 18:48:50.000000000 +0100
++++ faust-2.95.5/libraries/scripts/check_extremes.py	2026-12-07 16:56:26.956967128 +0100
+@@ -1,4 +1,4 @@
+-#!/usr/bin/env python3
++#!/usr/bin/python3
+ """Render every test with its sliders and number entries at their extremes.
+ 
+ Every other check renders the controls at their default value. Rule 9 of
+diff -rupN faust-2.95.5.old/libraries/scripts/check_filter_claims.py faust-2.95.5/libraries/scripts/check_filter_claims.py
+--- faust-2.95.5.old/libraries/scripts/check_filter_claims.py	2026-11-28 18:48:50.000000000 +0100
++++ faust-2.95.5/libraries/scripts/check_filter_claims.py	2026-12-07 16:56:18.050949364 +0100
+@@ -1,4 +1,4 @@
+-#!/usr/bin/env python3
++#!/usr/bin/python3
+ """Measure the filters of filters.lib and vaeffects.lib against their documentation.
+ 
+ For each documented `fi.*` / `ve.*` symbol that has a frequency parameter and
+diff -rupN faust-2.95.5.old/libraries/scripts/check_jumps.py faust-2.95.5/libraries/scripts/check_jumps.py
+--- faust-2.95.5.old/libraries/scripts/check_jumps.py	2026-11-28 18:48:50.000000000 +0100
++++ faust-2.95.5/libraries/scripts/check_jumps.py	2026-12-07 16:56:10.088971314 +0100
+@@ -1,4 +1,4 @@
+-#!/usr/bin/env python3
++#!/usr/bin/python3
+ """Render every test with its sliders and number entries jumping between their bounds.
+ 
+ check_extremes.py renders the controls held at their bounds for the whole
+diff -rupN faust-2.95.5.old/libraries/scripts/check_long.py faust-2.95.5/libraries/scripts/check_long.py
+--- faust-2.95.5.old/libraries/scripts/check_long.py	2026-11-28 18:48:50.000000000 +0100
++++ faust-2.95.5/libraries/scripts/check_long.py	2026-12-07 16:56:04.011018606 +0100
+@@ -1,4 +1,4 @@
+-#!/usr/bin/env python3
++#!/usr/bin/python3
+ """Render every test for minutes, in single and double precision, without references.
+ 
+ `make check` renders one second, `check-precision` one second at each rate:
+diff -rupN faust-2.95.5.old/libraries/scripts/check_mutation.py faust-2.95.5/libraries/scripts/check_mutation.py
+--- faust-2.95.5.old/libraries/scripts/check_mutation.py	2026-11-28 18:48:50.000000000 +0100
++++ faust-2.95.5/libraries/scripts/check_mutation.py	2026-12-07 16:55:57.271838340 +0100
+@@ -1,4 +1,4 @@
+-#!/usr/bin/env python3
++#!/usr/bin/python3
+ """Measure what the regression tests detect: small faults injected in the libraries.
+ 
+ `make check` says that nothing moved, `make check-weak` that a reference holds
+diff -rupN faust-2.95.5.old/libraries/scripts/check_osc_claims.py faust-2.95.5/libraries/scripts/check_osc_claims.py
+--- faust-2.95.5.old/libraries/scripts/check_osc_claims.py	2026-11-28 18:48:50.000000000 +0100
++++ faust-2.95.5/libraries/scripts/check_osc_claims.py	2026-12-07 16:55:49.225043254 +0100
+@@ -1,4 +1,4 @@
+-#!/usr/bin/env python3
++#!/usr/bin/python3
+ """Measure the oscillators of oscillators.lib and the antialiased functions of aanl.lib.
+ 
+ An oscillator given `freq` must sound at `freq` with the same waveform at
+diff -rupN faust-2.95.5.old/libraries/scripts/check_plots.py faust-2.95.5/libraries/scripts/check_plots.py
+--- faust-2.95.5.old/libraries/scripts/check_plots.py	2026-11-28 18:48:50.000000000 +0100
++++ faust-2.95.5/libraries/scripts/check_plots.py	2026-12-07 16:55:43.914902078 +0100
+@@ -1,4 +1,4 @@
+-#!/usr/bin/env python3
++#!/usr/bin/python3
+ """Check that the documentation figures are up to date with the libraries.
+ 
+ Regenerates every figure (`plot_lib.py` and `plot_families.py`) in a
+diff -rupN faust-2.95.5.old/libraries/scripts/check_precision.py faust-2.95.5/libraries/scripts/check_precision.py
+--- faust-2.95.5.old/libraries/scripts/check_precision.py	2026-11-28 18:48:50.000000000 +0100
++++ faust-2.95.5/libraries/scripts/check_precision.py	2026-12-07 16:55:37.957112464 +0100
+@@ -1,4 +1,4 @@
+-#!/usr/bin/env python3
++#!/usr/bin/python3
+ """Check the regression tests in single and double precision, across sample rates.
+ 
+ `make check` compares each test with a stored reference computed in double
+diff -rupN faust-2.95.5.old/libraries/scripts/check_reinit.py faust-2.95.5/libraries/scripts/check_reinit.py
+--- faust-2.95.5.old/libraries/scripts/check_reinit.py	2026-11-28 18:48:50.000000000 +0100
++++ faust-2.95.5/libraries/scripts/check_reinit.py	2026-12-07 16:55:31.805025099 +0100
+@@ -1,4 +1,4 @@
+-#!/usr/bin/env python3
++#!/usr/bin/python3
+ """Check that every test renders the same after a second init() as when fresh.
+ 
+ Every other check renders an instance initialized once. A host initializes
+diff -rupN faust-2.95.5.old/libraries/scripts/check_sr.py faust-2.95.5/libraries/scripts/check_sr.py
+--- faust-2.95.5.old/libraries/scripts/check_sr.py	2026-11-28 18:48:50.000000000 +0100
++++ faust-2.95.5/libraries/scripts/check_sr.py	2026-12-07 16:55:22.533074434 +0100
+@@ -1,4 +1,4 @@
+-#!/usr/bin/env python3
++#!/usr/bin/python3
+ """Check that every test sounds the same at 44.1, 96 and 192 kHz.
+ 
+ A parameter in Hz or in seconds must not move with the sample rate. Nothing
+diff -rupN faust-2.95.5.old/libraries/scripts/check_tuning.py faust-2.95.5/libraries/scripts/check_tuning.py
+--- faust-2.95.5.old/libraries/scripts/check_tuning.py	2026-11-28 18:48:50.000000000 +0100
++++ faust-2.95.5/libraries/scripts/check_tuning.py	2026-12-07 16:55:16.320879345 +0100
+@@ -1,4 +1,4 @@
+-#!/usr/bin/env python3
++#!/usr/bin/python3
+ """Measure the pitch of the pitched instruments of physmodels.lib at every sample rate.
+ 
+ A model given `f2l(freq)` and a MIDI instrument given its `freq` slider must
+diff -rupN faust-2.95.5.old/libraries/scripts/check_usage.py faust-2.95.5/libraries/scripts/check_usage.py
+--- faust-2.95.5.old/libraries/scripts/check_usage.py	2026-11-28 18:48:50.000000000 +0100
++++ faust-2.95.5/libraries/scripts/check_usage.py	2026-12-07 16:55:10.400928848 +0100
+@@ -1,4 +1,4 @@
+-#!/usr/bin/env python3
++#!/usr/bin/python3
+ """Compile the `#### Usage` section of every documented symbol.
+ 
+ Why
+diff -rupN faust-2.95.5.old/libraries/scripts/check_weak.py faust-2.95.5/libraries/scripts/check_weak.py
+--- faust-2.95.5.old/libraries/scripts/check_weak.py	2026-11-28 18:48:50.000000000 +0100
++++ faust-2.95.5/libraries/scripts/check_weak.py	2026-12-07 16:55:04.405081671 +0100
+@@ -1,4 +1,4 @@
+-#!/usr/bin/env python3
++#!/usr/bin/python3
+ """Flag the tests whose reference validates little: silent, constant, settled, inputs unused.
+ 
+ `make check` compares each test with its reference within FLOAT_TOL (1e-5),
+diff -rupN faust-2.95.5.old/libraries/scripts/fastmath_accuracy.py faust-2.95.5/libraries/scripts/fastmath_accuracy.py
+--- faust-2.95.5.old/libraries/scripts/fastmath_accuracy.py	2026-11-28 18:48:50.000000000 +0100
++++ faust-2.95.5/libraries/scripts/fastmath_accuracy.py	2026-12-07 16:54:58.090822085 +0100
+@@ -1,4 +1,4 @@
+-#!/usr/bin/env python3
++#!/usr/bin/python3
+ """The accuracy of the functions of fastmath.lib, in single and double precision.
+ 
+ Each function is compiled (scripts/check_precision.py's build and
+diff -rupN faust-2.95.5.old/libraries/scripts/faust_doc_api.py faust-2.95.5/libraries/scripts/faust_doc_api.py
+--- faust-2.95.5.old/libraries/scripts/faust_doc_api.py	2026-11-28 18:48:50.000000000 +0100
++++ faust-2.95.5/libraries/scripts/faust_doc_api.py	2026-12-07 16:54:48.149047289 +0100
+@@ -1,4 +1,4 @@
+-#!/usr/bin/env python3
++#!/usr/bin/python3
+ """Query a Faust documentation index with faustforge-like operations.
+ 
+ This script is the local counterpart of the Faust-library tools exposed by the
+diff -rupN faust-2.95.5.old/libraries/scripts/fit_fastmath.py faust-2.95.5/libraries/scripts/fit_fastmath.py
+--- faust-2.95.5.old/libraries/scripts/fit_fastmath.py	2026-11-28 18:48:50.000000000 +0100
++++ faust-2.95.5/libraries/scripts/fit_fastmath.py	2026-12-07 16:54:41.489032836 +0100
+@@ -1,4 +1,4 @@
+-#!/usr/bin/env python3
++#!/usr/bin/python3
+ """The coefficients of fastmath.lib, and the error of each approximation.
+ 
+ Each approximation is a polynomial in a reduced variable (a rational
+diff -rupN faust-2.95.5.old/libraries/scripts/floatdiff.py faust-2.95.5/libraries/scripts/floatdiff.py
+--- faust-2.95.5.old/libraries/scripts/floatdiff.py	2026-11-28 18:48:50.000000000 +0100
++++ faust-2.95.5/libraries/scripts/floatdiff.py	2026-12-07 16:54:34.590882010 +0100
+@@ -1,4 +1,4 @@
+-#!/usr/bin/env python3
++#!/usr/bin/python3
+ """Compare two test outputs line by line, numbers within a tolerance.
+ 
+ This is the comparator of `make check`: for each test, it compares the
+diff -rupN faust-2.95.5.old/libraries/scripts/lib_tests.py faust-2.95.5/libraries/scripts/lib_tests.py
+--- faust-2.95.5.old/libraries/scripts/lib_tests.py	2026-11-28 18:48:50.000000000 +0100
++++ faust-2.95.5/libraries/scripts/lib_tests.py	2026-12-07 16:54:28.276953119 +0100
+@@ -1,4 +1,4 @@
+-#!/usr/bin/env python3
++#!/usr/bin/python3
+ """Inventory and add the tests of a library, in its doc blocks and in tests/*.dsp.
+ 
+ Every test lives in two places (AGENTS.md, rule 8): first in the `#### Test`
+diff -rupN faust-2.95.5.old/libraries/scripts/normalize_licenses.py faust-2.95.5/libraries/scripts/normalize_licenses.py
+--- faust-2.95.5.old/libraries/scripts/normalize_licenses.py	2026-11-28 18:48:50.000000000 +0100
++++ faust-2.95.5/libraries/scripts/normalize_licenses.py	2026-12-07 16:54:21.976943408 +0100
+@@ -1,4 +1,4 @@
+-#!/usr/bin/env python3
++#!/usr/bin/python3
+ """Normalize `declare ... license` strings to SPDX identifiers.
+ 
+ The libraries historically used 16+ spellings for ~8 actual licenses
+diff -rupN faust-2.95.5.old/libraries/scripts/plot_families.py faust-2.95.5/libraries/scripts/plot_families.py
+--- faust-2.95.5.old/libraries/scripts/plot_families.py	2026-11-28 18:48:50.000000000 +0100
++++ faust-2.95.5/libraries/scripts/plot_families.py	2026-12-07 16:54:14.890875654 +0100
+@@ -1,4 +1,4 @@
+-#!/usr/bin/env python3
++#!/usr/bin/python3
+ """Generate documentation plots for the library families beyond aanl.lib.
+ 
+ Companion to `plot_lib.py` (the aanl.lib prototype, whose probe runner is
+diff -rupN faust-2.95.5.old/libraries/scripts/plot_lib.py faust-2.95.5/libraries/scripts/plot_lib.py
+--- faust-2.95.5.old/libraries/scripts/plot_lib.py	2026-11-28 18:48:50.000000000 +0100
++++ faust-2.95.5/libraries/scripts/plot_lib.py	2026-12-07 16:54:09.400975836 +0100
+@@ -1,4 +1,4 @@
+-#!/usr/bin/env python3
++#!/usr/bin/python3
+ """Generate documentation plots for library functions.
+ 
+ Prototype scope: `aanl.lib`, the antialiased nonlinearities. Those are the
+diff -rupN faust-2.95.5.old/libraries/scripts/sig2lean.py faust-2.95.5/libraries/scripts/sig2lean.py
+--- faust-2.95.5.old/libraries/scripts/sig2lean.py	2026-11-28 18:48:50.000000000 +0100
++++ faust-2.95.5/libraries/scripts/sig2lean.py	2026-12-07 16:54:03.444990910 +0100
+@@ -1,4 +1,4 @@
+-#!/usr/bin/env python3
++#!/usr/bin/python3
+ """faust-rs `--dump-sig` output  ->  Lean 4 `Sig` terms + certification theorems.
+ 
+     sig2lean.py <template.lean> <out.lean> <file.dsp> [<file.dsp> ...]
+diff -rupN faust-2.95.5.old/libraries/scripts/verify_matched2.py faust-2.95.5/libraries/scripts/verify_matched2.py
+--- faust-2.95.5.old/libraries/scripts/verify_matched2.py	2026-11-28 18:48:50.000000000 +0100
++++ faust-2.95.5/libraries/scripts/verify_matched2.py	2026-12-07 16:53:54.481074063 +0100
+@@ -1,4 +1,4 @@
+-#!/usr/bin/env python3
++#!/usr/bin/python3
+ """Verify the matched second-order filters of vaeffects.lib.
+ 
+ lowpass2Matched, highpass2Matched, bandpass2Matched, peaking2Matched,
+diff -rupN faust-2.95.5.old/tests/compile-tests/display-tail-sharing.py faust-2.95.5/tests/compile-tests/display-tail-sharing.py
+--- faust-2.95.5.old/tests/compile-tests/display-tail-sharing.py	2026-11-28 22:01:15.000000000 +0100
++++ faust-2.95.5/tests/compile-tests/display-tail-sharing.py	2026-12-07 17:05:55.227452943 +0100
+@@ -1,4 +1,4 @@
+-#!/usr/bin/env python3
++#!/usr/bin/python3
+ """Regression test: a bargraph's block-rate tail computes a shared node once.
+ 
+ The ocpp backend evaluates a harvested bargraph once per block, from
+diff -rupN faust-2.95.5.old/tests/compile-tests/empty-letrec.py faust-2.95.5/tests/compile-tests/empty-letrec.py
+--- faust-2.95.5.old/tests/compile-tests/empty-letrec.py	2026-11-28 22:01:15.000000000 +0100
++++ faust-2.95.5/tests/compile-tests/empty-letrec.py	2026-12-07 17:05:50.021378279 +0100
+@@ -1,4 +1,4 @@
+-#!/usr/bin/env python3
++#!/usr/bin/python3
+ """Regression test (issue #416): an empty letrec defines nothing.
+ 
+ `e letrec { }` is `e`, as `e with { }` is: the `where` definitions are only
+diff -rupN faust-2.95.5.old/tests/compile-tests/exe-path.py faust-2.95.5/tests/compile-tests/exe-path.py
+--- faust-2.95.5.old/tests/compile-tests/exe-path.py	2026-11-28 22:01:15.000000000 +0100
++++ faust-2.95.5/tests/compile-tests/exe-path.py	2026-12-07 17:05:42.451310880 +0100
+@@ -1,4 +1,4 @@
+-#!/usr/bin/env python3
++#!/usr/bin/python3
+ """Regression test: faust finds its own directory in PATH without which(1).
+ 
+ When called by a bare name, faust looks itself up in PATH to locate the
+diff -rupN faust-2.95.5.old/tests/compile-tests/fixed-point-tables.py faust-2.95.5/tests/compile-tests/fixed-point-tables.py
+--- faust-2.95.5.old/tests/compile-tests/fixed-point-tables.py	2026-11-28 22:01:15.000000000 +0100
++++ faust-2.95.5/tests/compile-tests/fixed-point-tables.py	2026-12-07 17:05:35.697376876 +0100
+@@ -1,4 +1,4 @@
+-#!/usr/bin/env python3
++#!/usr/bin/python3
+ """Compile generated C++ table fills against the Xilinx fixed-point types."""
+ 
+ import argparse
+diff -rupN faust-2.95.5.old/tests/compile-tests/hoist-negation.py faust-2.95.5/tests/compile-tests/hoist-negation.py
+--- faust-2.95.5.old/tests/compile-tests/hoist-negation.py	2026-11-28 22:01:15.000000000 +0100
++++ faust-2.95.5/tests/compile-tests/hoist-negation.py	2026-12-07 17:05:29.127311652 +0100
+@@ -1,4 +1,4 @@
+-#!/usr/bin/env python3
++#!/usr/bin/python3
+ """Regression test: a negated constant or control-rate expression is hoisted.
+ 
+ The code generators compile -1*y (and y*-1) as -y and never cache the
+diff -rupN faust-2.95.5.old/tests/compile-tests/integer-pow-backends.py faust-2.95.5/tests/compile-tests/integer-pow-backends.py
+--- faust-2.95.5.old/tests/compile-tests/integer-pow-backends.py	2026-11-28 22:01:15.000000000 +0100
++++ faust-2.95.5/tests/compile-tests/integer-pow-backends.py	2026-12-07 17:05:15.689350752 +0100
+@@ -1,4 +1,4 @@
+-#!/usr/bin/env python3
++#!/usr/bin/python3
+ """Compile and execute integer-power regressions in Rust and Julia.
+ 
+ Subtract in integer arithmetic before converting DSP outputs to sample floats:
+diff -rupN faust-2.95.5.old/tests/compile-tests/integer-pow.py faust-2.95.5/tests/compile-tests/integer-pow.py
+--- faust-2.95.5.old/tests/compile-tests/integer-pow.py	2026-11-28 22:01:15.000000000 +0100
++++ faust-2.95.5/tests/compile-tests/integer-pow.py	2026-12-07 17:05:21.347345363 +0100
+@@ -1,4 +1,4 @@
+-#!/usr/bin/env python3
++#!/usr/bin/python3
+ """Regression test for integer pow with run-time exponent (Issue #1340).
+ 
+ When both arguments of pow are integers and the exponent is a non-constant
+diff -rupN faust-2.95.5.old/tests/compile-tests/java-math.py faust-2.95.5/tests/compile-tests/java-math.py
+--- faust-2.95.5.old/tests/compile-tests/java-math.py	2026-11-28 22:01:15.000000000 +0100
++++ faust-2.95.5/tests/compile-tests/java-math.py	2026-12-07 17:05:06.491373492 +0100
+@@ -1,4 +1,4 @@
+-#!/usr/bin/env python3
++#!/usr/bin/python3
+ """Compile and execute Java math, numeric conversion and UI regressions."""
+ 
+ from pathlib import Path
+diff -rupN faust-2.95.5.old/tests/compile-tests/julia-float-to-int.py faust-2.95.5/tests/compile-tests/julia-float-to-int.py
+--- faust-2.95.5.old/tests/compile-tests/julia-float-to-int.py	2026-11-28 22:01:15.000000000 +0100
++++ faust-2.95.5/tests/compile-tests/julia-float-to-int.py	2026-12-07 17:04:57.137262658 +0100
+@@ -1,4 +1,4 @@
+-#!/usr/bin/env python3
++#!/usr/bin/python3
+ """Compile and execute float-to-integer conversions in Julia.
+ 
+ The Julia backend converted a float to an integer with trunc(Int32, x),
+diff -rupN faust-2.95.5.old/tests/compile-tests/math-domain.py faust-2.95.5/tests/compile-tests/math-domain.py
+--- faust-2.95.5.old/tests/compile-tests/math-domain.py	2026-11-28 22:01:15.000000000 +0100
++++ faust-2.95.5/tests/compile-tests/math-domain.py	2026-12-07 17:04:48.735275837 +0100
+@@ -1,4 +1,4 @@
+-#!/usr/bin/env python3
++#!/usr/bin/python3
+ """Run math functions out of their domain, and isnan/isinf, in Julia and Cmajor.
+ 
+ C returns NaN for sqrt(-2), log(-2), asin(-2), a negative base to a
+diff -rupN faust-2.95.5.old/tests/compile-tests/nonfinite-constants.py faust-2.95.5/tests/compile-tests/nonfinite-constants.py
+--- faust-2.95.5.old/tests/compile-tests/nonfinite-constants.py	2026-11-28 22:01:15.000000000 +0100
++++ faust-2.95.5/tests/compile-tests/nonfinite-constants.py	2026-12-07 17:04:42.413580585 +0100
+@@ -1,4 +1,4 @@
+-#!/usr/bin/env python3
++#!/usr/bin/python3
+ """Compile and execute non-finite constants (C++, Julia, Rust, Java, D, C#, AssemblyScript).
+ 
+ An infinite constant was printed as INFINITY whatever its sign, so the C++
+diff -rupN faust-2.95.5.old/tests/compile-tests/primitive-labels.py faust-2.95.5/tests/compile-tests/primitive-labels.py
+--- faust-2.95.5.old/tests/compile-tests/primitive-labels.py	2026-11-28 22:01:15.000000000 +0100
++++ faust-2.95.5/tests/compile-tests/primitive-labels.py	2026-12-07 17:04:37.321222875 +0100
+@@ -1,4 +1,4 @@
+-#!/usr/bin/env python3
++#!/usr/bin/python3
+ """Regression test (issue #323): a string named after a math primitive.
+ 
+ An extended primitive (exp, cos, pow...) is attached to the ordinary symbol
+diff -rupN faust-2.95.5.old/tests/compile-tests/svg-root-name.py faust-2.95.5/tests/compile-tests/svg-root-name.py
+--- faust-2.95.5.old/tests/compile-tests/svg-root-name.py	2026-11-28 22:01:15.000000000 +0100
++++ faust-2.95.5/tests/compile-tests/svg-root-name.py	2026-12-07 17:04:27.769329828 +0100
+@@ -1,4 +1,4 @@
+-#!/usr/bin/env python3
++#!/usr/bin/python3
+ """Regression test: the root diagram of -svg is always process.svg.
+ 
+ The tools that open a drawing (faustgen~, faust2firefox, faust2svgviewer,
+diff -rupN faust-2.95.5.old/tests/determinism/lint/unsequenced.py faust-2.95.5/tests/determinism/lint/unsequenced.py
+--- faust-2.95.5.old/tests/determinism/lint/unsequenced.py	2026-11-28 22:01:15.000000000 +0100
++++ faust-2.95.5/tests/determinism/lint/unsequenced.py	2026-12-07 16:58:29.793206869 +0100
+@@ -1,4 +1,4 @@
+-#!/usr/bin/env python3
++#!/usr/bin/python3
+ """The unsequenced-construction lint.
+ 
+ The compiler's trees carry a serial number given at creation ; every order the
+diff -rupN faust-2.95.5.old/tests/impulse-tests/tools/impulseasc.js faust-2.95.5/tests/impulse-tests/tools/impulseasc.js
+--- faust-2.95.5.old/tests/impulse-tests/tools/impulseasc.js	2026-11-28 22:01:15.000000000 +0100
++++ faust-2.95.5/tests/impulse-tests/tools/impulseasc.js	2026-12-07 17:01:11.124678914 +0100
+@@ -1,4 +1,4 @@
+-#!/usr/bin/env node
++#!/usr/bin/node
+ 
+ /*
+  * Experimental impulse runner for the Faust AssemblyScript backend.
+diff -rupN faust-2.95.5.old/tests/impulse-tests/tools/java-impulse.py faust-2.95.5/tests/impulse-tests/tools/java-impulse.py
+--- faust-2.95.5.old/tests/impulse-tests/tools/java-impulse.py	2026-11-28 22:01:15.000000000 +0100
++++ faust-2.95.5/tests/impulse-tests/tools/java-impulse.py	2026-12-07 17:00:56.651302420 +0100
+@@ -1,4 +1,4 @@
+-#!/usr/bin/env python3
++#!/usr/bin/python3
+ """JDK preflight and strict checks for Java double impulse responses."""
+ import argparse
+ import json
+diff -rupN faust-2.95.5.old/tests/interp-tests/interp-fpb/run-bench.py faust-2.95.5/tests/interp-tests/interp-fpb/run-bench.py
+--- faust-2.95.5.old/tests/interp-tests/interp-fpb/run-bench.py	2026-11-28 22:01:15.000000000 +0100
++++ faust-2.95.5/tests/interp-tests/interp-fpb/run-bench.py	2026-12-07 17:03:57.129372996 +0100
+@@ -1,4 +1,4 @@
+-#!/usr/bin/env python3
++#!/usr/bin/python3
+ """
+ Interp vs interp-fpb: correctness and speed on DSPs of the Faust examples (DSPS below).
+ 
+diff -rupN faust-2.95.5.old/tests/interp-tests/interp-ydsp/run-bench.py faust-2.95.5/tests/interp-tests/interp-ydsp/run-bench.py
+--- faust-2.95.5.old/tests/interp-tests/interp-ydsp/run-bench.py	2026-11-28 22:01:15.000000000 +0100
++++ faust-2.95.5/tests/interp-tests/interp-ydsp/run-bench.py	2026-12-07 17:03:41.291270068 +0100
+@@ -1,4 +1,4 @@
+-#!/usr/bin/env python3
++#!/usr/bin/python3
+ """
+ Phase 0 of ANALYSE_YDSP_JIT.md: the FBC compiled by YDSP (interp-ydsp) against the interpreter, interp-fpb and
+ interp-mir, with and without the promotion of heap cells to registers, on the DSPs of the FPB bench.
+diff -rupN faust-2.95.5.old/tests/interp-tests/interp-ydsp/run-corpus.py faust-2.95.5/tests/interp-tests/interp-ydsp/run-corpus.py
+--- faust-2.95.5.old/tests/interp-tests/interp-ydsp/run-corpus.py	2026-11-28 22:01:15.000000000 +0100
++++ faust-2.95.5/tests/interp-tests/interp-ydsp/run-corpus.py	2026-12-07 17:03:34.703307747 +0100
+@@ -1,4 +1,4 @@
+-#!/usr/bin/env python3
++#!/usr/bin/python3
+ """
+ interp-ydsp against interp-mir on a corpus of DSPs (directories of .dsp files), with the bench executables that
+ run-bench.py builds (bench-interp-float, bench-mir-float, bench-ydsp-float in --bin).
+diff -rupN faust-2.95.5.old/tests/jax-tests/benchmark_delays.py faust-2.95.5/tests/jax-tests/benchmark_delays.py
+--- faust-2.95.5.old/tests/jax-tests/benchmark_delays.py	2026-11-28 22:01:15.000000000 +0100
++++ faust-2.95.5/tests/jax-tests/benchmark_delays.py	2026-12-07 17:02:22.849337787 +0100
+@@ -1,4 +1,4 @@
+-#!/usr/bin/env python3
++#!/usr/bin/python3
+ """
+ Benchmark script for testing JAX delay line optimizations.
+ 
+@@ -237,4 +237,4 @@ Always verify correctness when changing
+         sys.exit(1)
+ 
+ if __name__ == "__main__":
+-    main()
+\ Manca newline alla fine del file
++    main()
+diff -rupN faust-2.95.5.old/tests/jax-tests/display_benchmark_summary.py faust-2.95.5/tests/jax-tests/display_benchmark_summary.py
+--- faust-2.95.5.old/tests/jax-tests/display_benchmark_summary.py	2026-11-28 22:01:15.000000000 +0100
++++ faust-2.95.5/tests/jax-tests/display_benchmark_summary.py	2026-12-07 17:02:15.477242082 +0100
+@@ -1,4 +1,4 @@
+-#!/usr/bin/env python3
++#!/usr/bin/python3
+ """Display benchmark summary from JSON results."""
+ 
+ import json
+@@ -23,4 +23,4 @@ def main():
+     return 0
+ 
+ if __name__ == "__main__":
+-    sys.exit(main())
+\ Manca newline alla fine del file
++    sys.exit(main())
+diff -rupN faust-2.95.5.old/tests/jax-tests/test_ci_validation.py faust-2.95.5/tests/jax-tests/test_ci_validation.py
+--- faust-2.95.5.old/tests/jax-tests/test_ci_validation.py	2026-11-28 22:01:15.000000000 +0100
++++ faust-2.95.5/tests/jax-tests/test_ci_validation.py	2026-12-07 17:01:59.831216237 +0100
+@@ -1,4 +1,4 @@
+-#!/usr/bin/env python3
++#!/usr/bin/python3
+ """
+ CI validation script for JAX backend tests.
+ Ensures critical features are working correctly.
+diff -rupN faust-2.95.5.old/tests/jax-tests/test_magic_clamp_integration.py faust-2.95.5/tests/jax-tests/test_magic_clamp_integration.py
+--- faust-2.95.5.old/tests/jax-tests/test_magic_clamp_integration.py	2026-11-28 22:01:15.000000000 +0100
++++ faust-2.95.5/tests/jax-tests/test_magic_clamp_integration.py	2026-12-07 17:01:54.863204936 +0100
+@@ -1,4 +1,4 @@
+-#!/usr/bin/env python3
++#!/usr/bin/python3
+ """
+ Test that magic_clamp integration works correctly in compiled Faust DSPs.
+ """
+diff -rupN faust-2.95.5.old/tests/jax-tests/test_random.py faust-2.95.5/tests/jax-tests/test_random.py
+--- faust-2.95.5.old/tests/jax-tests/test_random.py	2026-11-28 22:01:15.000000000 +0100
++++ faust-2.95.5/tests/jax-tests/test_random.py	2026-12-07 17:01:46.591316541 +0100
+@@ -1,4 +1,4 @@
+-#!/usr/bin/env python3
++#!/usr/bin/python3
+ """
+ Test script for JAX random_uniform foreign function feature.
+ This verifies that the random generation produces proper random values
+diff -rupN faust-2.95.5.old/tests/signal-tests/generate-api-references.py faust-2.95.5/tests/signal-tests/generate-api-references.py
+--- faust-2.95.5.old/tests/signal-tests/generate-api-references.py	2026-11-28 22:01:15.000000000 +0100
++++ faust-2.95.5/tests/signal-tests/generate-api-references.py	2026-12-07 16:59:02.373055661 +0100
+@@ -1,4 +1,4 @@
+-#!/usr/bin/env python3
++#!/usr/bin/python3
+ """Generate a relocation for every exported free-function declaration in an API header."""
+ 
+ import argparse
+diff -rupN faust-2.95.5.old/tests/synthetic/summary.py faust-2.95.5/tests/synthetic/summary.py
+--- faust-2.95.5.old/tests/synthetic/summary.py	2026-11-28 22:01:15.000000000 +0100
++++ faust-2.95.5/tests/synthetic/summary.py	2026-12-07 16:59:52.818025489 +0100
+@@ -1,4 +1,4 @@
+-#!/usr/bin/env python3
++#!/usr/bin/python3
+ """Summary of a bench results.tsv : per family, the ocpp/cpp ratio (geomean,
+ best, worst), the medians, and the efficiency per unit of work of each
+ backend (nanoseconds per frame and per unit) with the most and least
+diff -rupN faust-2.95.5.old/tests/ui-export/check_html.py faust-2.95.5/tests/ui-export/check_html.py
+--- faust-2.95.5.old/tests/ui-export/check_html.py	2026-11-28 22:01:15.000000000 +0100
++++ faust-2.95.5/tests/ui-export/check_html.py	2026-12-07 16:59:29.758994374 +0100
+@@ -1,4 +1,4 @@
+-#!/usr/bin/env python3
++#!/usr/bin/python3
+ """
+ Simple HTML sanity check:
+ - Ensures presence of key widget classes and data attributes.
+diff -rupN faust-2.95.5.old/tests/ui-export/check_svg.py faust-2.95.5/tests/ui-export/check_svg.py
+--- faust-2.95.5.old/tests/ui-export/check_svg.py	2026-11-28 22:01:15.000000000 +0100
++++ faust-2.95.5/tests/ui-export/check_svg.py	2026-12-07 16:59:24.790674889 +0100
+@@ -1,4 +1,4 @@
+-#!/usr/bin/env python3
++#!/usr/bin/python3
+ """
+ Simple SVG sanity check:
+ - Ensures presence of key widget classes and data attributes.
+diff -rupN faust-2.95.5.old/tools/faust2appls/check-au.sh faust-2.95.5/tools/faust2appls/check-au.sh
+--- faust-2.95.5.old/tools/faust2appls/check-au.sh	2026-11-28 22:01:15.000000000 +0100
++++ faust-2.95.5/tools/faust2appls/check-au.sh	2026-12-07 17:08:18.606110236 +0100
+@@ -1,4 +1,4 @@
+-#!/usr/bin/env bash
++#!/usr/bin/bash
+ failures=0
+ for i in `seq 0 $1`; do
+ 	auvaltool -v aufx cabl Gram 1> /dev/null 2> /dev/null
+diff -rupN faust-2.95.5.old/tools/faust2appls/faust2atomsnippets faust-2.95.5/tools/faust2appls/faust2atomsnippets
+--- faust-2.95.5.old/tools/faust2appls/faust2atomsnippets	2026-11-28 22:01:15.000000000 +0100
++++ faust-2.95.5/tools/faust2appls/faust2atomsnippets	2026-12-07 17:09:03.154581028 +0100
+@@ -1,4 +1,4 @@
+-#!/usr/bin/env python3
++#!/usr/bin/python3
+ 
+ # ---------------------- faust2atomsnippets -----------------------
+ # Usage: `faust2atomsnippets *.lib > faust-library.cson`
+diff -rupN faust-2.95.5.old/tools/faust2appls/faust2clap faust-2.95.5/tools/faust2appls/faust2clap
+--- faust-2.95.5.old/tools/faust2appls/faust2clap	2026-11-28 22:01:15.000000000 +0100
++++ faust-2.95.5/tools/faust2appls/faust2clap	2026-12-07 17:08:57.092543325 +0100
+@@ -1,4 +1,4 @@
+-#!/usr/bin/env python3
++#!/usr/bin/python3
+ """faust2clap - compile a Faust DSP program into a CLAP plugin.
+ 
+ This tool is written in Python while its siblings in this directory are bash
+diff -rupN faust-2.95.5.old/tools/faust2appls/faust2cpalrust faust-2.95.5/tools/faust2appls/faust2cpalrust
+--- faust-2.95.5.old/tools/faust2appls/faust2cpalrust	2026-11-28 22:01:15.000000000 +0100
++++ faust-2.95.5/tools/faust2appls/faust2cpalrust	2026-12-07 17:21:09.111544121 +0100
+@@ -1,4 +1,4 @@
+-#! /usr/bin/env bash
++#! /usr/bin/bash
+ set -e
+ 
+ #####################################################################
+diff -rupN faust-2.95.5.old/tools/faust2appls/faust2jackrust faust-2.95.5/tools/faust2appls/faust2jackrust
+--- faust-2.95.5.old/tools/faust2appls/faust2jackrust	2026-11-28 22:01:15.000000000 +0100
++++ faust-2.95.5/tools/faust2appls/faust2jackrust	2026-12-07 17:21:27.647781305 +0100
+@@ -1,4 +1,4 @@
+-#! /usr/bin/env bash
++#! /usr/bin/bash
+ set -e
+ 
+ #####################################################################
+diff -rupN faust-2.95.5.old/tools/faust2appls/faust2md faust-2.95.5/tools/faust2appls/faust2md
+--- faust-2.95.5.old/tools/faust2appls/faust2md	2026-11-28 22:01:15.000000000 +0100
++++ faust-2.95.5/tools/faust2appls/faust2md	2026-12-07 17:08:51.386572407 +0100
+@@ -1,4 +1,4 @@
+-#!/usr/bin/env python3
++#!/usr/bin/python3
+ #
+ # ---------------------- faust2md ----------------------
+ # Usage: `faust2md [-t 4] [-c] [-f] foo.dsp > foo.md`
+diff -rupN faust-2.95.5.old/tools/faust2appls/faust2portaudiorust faust-2.95.5/tools/faust2appls/faust2portaudiorust
+--- faust-2.95.5.old/tools/faust2appls/faust2portaudiorust	2026-11-28 22:01:15.000000000 +0100
++++ faust-2.95.5/tools/faust2appls/faust2portaudiorust	2026-12-07 17:21:48.952429137 +0100
+@@ -1,4 +1,4 @@
+-#! /usr/bin/env bash
++#! /usr/bin/bash
+ set -e
+ 
+ #####################################################################
+diff -rupN faust-2.95.5.old/tools/faust2appls/faust2sc.py faust-2.95.5/tools/faust2appls/faust2sc.py
+--- faust-2.95.5.old/tools/faust2appls/faust2sc.py	2026-11-28 22:01:15.000000000 +0100
++++ faust-2.95.5/tools/faust2appls/faust2sc.py	2026-12-07 17:08:45.832729684 +0100
+@@ -1,4 +1,4 @@
+-#!/usr/bin/env python3
++#!/usr/bin/python3
+ # Compile a faust file as a SuperCollider help file
+ import os
+ import sys
+diff -rupN faust-2.95.5.old/tools/faust2appls/faust2sublimecompletions faust-2.95.5/tools/faust2appls/faust2sublimecompletions
+--- faust-2.95.5.old/tools/faust2appls/faust2sublimecompletions	2026-11-28 22:01:15.000000000 +0100
++++ faust-2.95.5/tools/faust2appls/faust2sublimecompletions	2026-12-07 17:08:37.224391527 +0100
+@@ -1,4 +1,4 @@
+-#!/usr/bin/env python3
++#!/usr/bin/python3
+ 
+ # ---------------------- faust2sublimecompletions -----------------------
+ # Usage: `faust2sublimecompletions *.lib > faust.sublime-completions`
+diff -rupN faust-2.95.5.old/tools/faust2appls/faust2tidalcycles faust-2.95.5/tools/faust2appls/faust2tidalcycles
+--- faust-2.95.5.old/tools/faust2appls/faust2tidalcycles	2026-11-28 22:01:15.000000000 +0100
++++ faust-2.95.5/tools/faust2appls/faust2tidalcycles	2026-12-07 17:08:31.898321420 +0100
+@@ -1,4 +1,4 @@
+-#!/usr/bin/env python3
++#!/usr/bin/python3
+ 
+ import os
+ import os.path
+diff -rupN faust-2.95.5.old/tools/faust2appls/faust2wwise.py faust-2.95.5/tools/faust2appls/faust2wwise.py
+--- faust-2.95.5.old/tools/faust2appls/faust2wwise.py	2026-11-28 22:01:15.000000000 +0100
++++ faust-2.95.5/tools/faust2appls/faust2wwise.py	2026-12-07 17:08:24.304317075 +0100
+@@ -1,4 +1,4 @@
+-#!/usr/bin/env python3
++#!/usr/bin/python3
+ 
+ # #####################################################################
+ #                                                                     #
+@@ -180,4 +180,4 @@ if __name__ == "__main__":
+ 
+             print("Exiting faust2wwise with error code 1 : Missing or inaccessible environment variables or system calls.")
+             print_message_on_fail()
+-            sys.exit(1)
+\ Manca newline alla fine del file
++            sys.exit(1)
+diff -rupN faust-2.95.5.old/tools/faust2sc-1.0.0/faust2sc faust-2.95.5/tools/faust2sc-1.0.0/faust2sc
+--- faust-2.95.5.old/tools/faust2sc-1.0.0/faust2sc	2026-11-28 22:01:15.000000000 +0100
++++ faust-2.95.5/tools/faust2sc-1.0.0/faust2sc	2026-12-07 17:10:21.856223999 +0100
+@@ -1,4 +1,4 @@
+-#!/usr/bin/env ruby
++#!/usr/bin/ruby
+ # ======================================================================
+ # faust2sc - Generate language modules from Faust XML.
+ # Copyright (C) 2005-2008 Stefan Kersten
+diff -rupN faust-2.95.5.old/tools/faustauto/faustauto.py faust-2.95.5/tools/faustauto/faustauto.py
+--- faust-2.95.5.old/tools/faustauto/faustauto.py	2026-11-28 22:01:15.000000000 +0100
++++ faust-2.95.5/tools/faustauto/faustauto.py	2026-12-07 17:07:04.229394638 +0100
+@@ -1,4 +1,4 @@
+-#!/usr/bin/env python3
++#!/usr/bin/python3
+ """faustauto — the complete auto mode of the ocpp backend, in two layers.
+ 
+ Layer 1 (static, free): the program signature (FAUST_SS_SIG) prunes the
+diff -rupN faust-2.95.5.old/tools/faustauto/genetic.py faust-2.95.5/tools/faustauto/genetic.py
+--- faust-2.95.5.old/tools/faustauto/genetic.py	2026-11-28 22:01:15.000000000 +0100
++++ faust-2.95.5/tools/faustauto/genetic.py	2026-12-07 17:06:57.505519631 +0100
+@@ -1,4 +1,4 @@
+-#!/usr/bin/env python3
++#!/usr/bin/python3
+ """genetic — genetic exploration of the compilation-option space
+ around ONE program, under the promoted judge.
+ 
+diff -rupN faust-2.95.5.old/tools/faustauto/paramsearch.py faust-2.95.5/tools/faustauto/paramsearch.py
+--- faust-2.95.5.old/tools/faustauto/paramsearch.py	2026-11-28 22:01:15.000000000 +0100
++++ faust-2.95.5/tools/faustauto/paramsearch.py	2026-12-07 17:06:50.129533666 +0100
+@@ -1,4 +1,4 @@
+-#!/usr/bin/env python3
++#!/usr/bin/python3
+ """paramsearch — layer 3: search over the compiler's numeric
+ parameters, under the same judge as the elections (six locks).
+ 
+diff -rupN faust-2.95.5.old/tools/faust-config faust-2.95.5/tools/faust-config
+--- faust-2.95.5.old/tools/faust-config	2026-11-28 22:01:15.000000000 +0100
++++ faust-2.95.5/tools/faust-config	2026-12-07 17:06:27.257618133 +0100
+@@ -1,4 +1,4 @@
+-#!/usr/bin/env bash
++#!/usr/bin/bash
+ #
+ 
+ function usage {
+diff -rupN faust-2.95.5.old/tools/physicalModeling/inkscape2scad/paths2openscad.py faust-2.95.5/tools/physicalModeling/inkscape2scad/paths2openscad.py
+--- faust-2.95.5.old/tools/physicalModeling/inkscape2scad/paths2openscad.py	2026-11-28 22:01:15.000000000 +0100
++++ faust-2.95.5/tools/physicalModeling/inkscape2scad/paths2openscad.py	2026-12-07 17:09:54.619351251 +0100
+@@ -1,4 +1,4 @@
+-#!/usr/bin/env python
++#!/usr/bin/python
+ 
+ # openscad.py
+ 
+diff -rupN faust-2.95.5.old/tools/physicalModeling/ir2dsp/ir2dspoly.py faust-2.95.5/tools/physicalModeling/ir2dsp/ir2dspoly.py
+--- faust-2.95.5.old/tools/physicalModeling/ir2dsp/ir2dspoly.py	2026-11-28 22:01:15.000000000 +0100
++++ faust-2.95.5/tools/physicalModeling/ir2dsp/ir2dspoly.py	2026-12-07 17:09:31.169046936 +0100
+@@ -1,4 +1,4 @@
+-#!/usr/bin/env python
++#!/usr/bin/python
+ # -*- coding: utf-8 -*-
+ # id2dsp.py
+ # Copyright Pierre-Amaury Grumiaux, Pierre Jouvelot, Emilio Jesus Gallego Arias,
+@@ -149,4 +149,4 @@ file.write("\nprocess = pm.impulseExcita
+ 
+ file.close();
+ 
+-print(modelName + ".dsp has been successfully created!")
+\ Manca newline alla fine del file
++print(modelName + ".dsp has been successfully created!")
+diff -rupN faust-2.95.5.old/tools/physicalModeling/ir2dsp/ir2dsp.py faust-2.95.5/tools/physicalModeling/ir2dsp/ir2dsp.py
+--- faust-2.95.5.old/tools/physicalModeling/ir2dsp/ir2dsp.py	2026-11-28 22:01:15.000000000 +0100
++++ faust-2.95.5/tools/physicalModeling/ir2dsp/ir2dsp.py	2026-12-07 17:09:37.669024616 +0100
+@@ -1,4 +1,4 @@
+-#!/usr/bin/env python
++#!/usr/bin/python
+ # -*- coding: utf-8 -*-
+ # id2dsp.py
+ # Copyright Pierre-Amaury Grumiaux, Pierre Jouvelot, Emilio Jesus Gallego Arias,
+@@ -146,4 +146,4 @@ file.write("\nprocess = pm.impulseExcita
+ 
+ file.close();
+ 
+-print(modelName + ".dsp has been successfully created!")
+\ Manca newline alla fine del file
++print(modelName + ".dsp has been successfully created!")
+diff -rupN faust-2.95.5.old/tools/scbuilder/scbuilder faust-2.95.5/tools/scbuilder/scbuilder
+--- faust-2.95.5.old/tools/scbuilder/scbuilder	2026-11-28 22:01:15.000000000 +0100
++++ faust-2.95.5/tools/scbuilder/scbuilder	2026-12-07 17:07:24.722924382 +0100
+@@ -1,4 +1,4 @@
+-#!/usr/bin/env ruby
++#!/usr/bin/ruby
+ #
+ # File:         scbuilder
+ # Contents:     Build script for SuperCollider plugins
+diff -rupN faust-2.95.5.old/tools/wasm/em++ faust-2.95.5/tools/wasm/em++
+--- faust-2.95.5.old/tools/wasm/em++	2026-11-28 22:01:15.000000000 +0100
++++ faust-2.95.5/tools/wasm/em++	2026-12-07 17:10:46.992507286 +0100
+@@ -1,4 +1,4 @@
+-#!/usr/bin/env bash
++#!/usr/bin/bash
+ # Match the emcc wrapper when CMake emits host-only `-arch` flags for the
+ # target-local Emscripten C++ build.  em++ must be used for C++ linking so that
+ # Emscripten supplies libc++.
+diff -rupN faust-2.95.5.old/tools/wasm/python3 faust-2.95.5/tools/wasm/python3
+--- faust-2.95.5.old/tools/wasm/python3	2026-11-28 22:01:15.000000000 +0100
++++ faust-2.95.5/tools/wasm/python3	2026-12-07 17:11:16.937405711 +0100
+@@ -1,4 +1,4 @@
+-#!/usr/bin/env bash
++#!/usr/bin/bash
+ # Emscripten currently requires Python 3.10+.  Keep the Xcode-provided
+ # Python 3.9 from being selected through emcc's `/usr/bin/env python3` shebang.
+ for python in python3.13 python3.12 python3.11 python3.10; do
